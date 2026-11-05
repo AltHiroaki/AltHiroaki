@@ -15,7 +15,7 @@ I’m studying in the **Information Systems Design Major, Informatics Division, 
 
   ### 所属 🥕
   - ITものづくりプロジェクト AppLii💻
-  - 和歌山大学非公認サークルわだイカ🦑 役員  
+  - 和歌山大学非公認サークルわだイカ🦑
 
   ### 好きなご飯 🍖
   - お寿司
