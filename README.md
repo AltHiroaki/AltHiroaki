@@ -11,7 +11,7 @@ I’m studying in the **Information Systems Design Major, Informatics Division, 
   #### 名前✒️
   <strong>信 寛昭</strong>
 
-  <img src="IMG_8218.jpg" width=50%>
+  <img src="IMG_8218.jpg" width="50%" alt="赤い花が一面に咲く山の斜面を眺める人の後ろ姿">
 
   ### 所属 🥕
   - ITものづくりプロジェクト AppLii💻
@@ -30,9 +30,9 @@ I’m studying in the **Information Systems Design Major, Informatics Division, 
 
   もっとも歓喜する瞬間とは、一番風呂に入る時である。🛀（ひろあき）
 
-  `
+  ```bash
   git pull origin main
-  `
+  ```
   
 
   ### 特技 ✍️
@@ -47,13 +47,23 @@ I’m studying in the **Information Systems Design Major, Informatics Division, 
   - 曲を聴くこと
   
 <a href="https://youtu.be/C5-GCpRhjBA" target="_blank">
-  <img src="http://img.youtube.com/vi/C5-GCpRhjBA/maxresdefault.jpg" width="50%" alt="透明な街">
+  <img src="https://img.youtube.com/vi/C5-GCpRhjBA/maxresdefault.jpg" width="50%" alt="透明な街">
 </a>
 
   - 寝ること
 
   ### 現在の目標 🎯
   - [ ] 応用情報技術者試験の取得
+
+## 作ったもの 🛠️
+
+| 作品 | 概要 | 技術 |
+| --- | --- | --- |
+| [よりみち日和](https://github.com/AltHiroaki/yorimitiBiyori) | 空いた時間にできる小さな「よりみち」を提案する Android アプリ | Flutter, Dart |
+| [SlideTasks](https://github.com/AltHiroaki/todo_list) | 画面の右端に常駐し、Google Tasks と同期する Windows 用のタスク管理アプリ | Python, PyQt6 |
+| [VECTOR ARENA](https://github.com/AltHiroaki/Roguelike_shouting_game) | 負けると能力を取得できる、2D のオンライン対戦アクションゲーム | Java |
+| [ブキ選出メーカー](https://althiroaki.github.io/splatoon3-weapon-randomizer/) | スプラトゥーン3 のブキをランダムに選ぶ Web アプリ | JavaScript |
+| [Splatoon3 Team Randomizer](https://althiroaki.github.io/Splatoon_Teamrandomizer/) | X パワーをもとにチームを分ける Web アプリ | JavaScript |
 
 ## 経歴  🗂️
   追手門学院大手前高等学校  
